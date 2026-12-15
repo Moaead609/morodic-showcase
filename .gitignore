@@ -1,0 +1,16 @@
+# Showcase documentation only: never copy secrets or application source.
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+*.pem
+*.p12
+*.mobileprovision
+*.log
+.DS_Store
+Thumbs.db
+node_modules/
+.expo/
+dist/
+build/
