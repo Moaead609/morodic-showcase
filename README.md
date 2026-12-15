@@ -34,16 +34,25 @@ The project is developed as a personal software engineering project. It is curre
 
 ## Screenshots
 
-Screenshots are being prepared from real Android builds, with private data replaced by demo content. The planned gallery will include:
+*Real Android preview screenshots. MORODIC is in active development, so the interface and features may change.*
 
-1. Language search and dictionary results
-2. EPUB reader and text selection
-3. Library and Discover
-4. Vocabulary sets
-5. Flashcards and Matching exercises
-6. Learn and progress
+| Dictionary & grammar | EPUB reader |
+| :---: | :---: |
+| <img src="screenshots/01-dictionary.jpg" alt="MORODIC dictionary lookup and Romanian noun grammar" width="270"> | <img src="screenshots/02-epub-reader.jpg" alt="MORODIC EPUB reading view" width="270"> |
 
-See [the screenshot capture checklist](docs/SCREENSHOTS.md). No simulated screens are presented as actual app screenshots.
+| Personal library | Vocabulary sets |
+| :---: | :---: |
+| <img src="screenshots/03-personal-library.jpg" alt="Personal EPUB library" width="270"> | <img src="screenshots/04-vocabulary-sets.jpg" alt="Saved vocabulary cards" width="270"> |
+
+| Study dashboard | Matching exercise |
+| :---: | :---: |
+| <img src="screenshots/05-study-exercises.jpg" alt="Flashcards and practice dashboard" width="270"> | <img src="screenshots/06-matching.jpg" alt="Multilingual matching exercise" width="270"> |
+
+| Language home | Reader customization |
+| :---: | :---: |
+| <img src="screenshots/07-language-home.jpg" alt="Language lookup home and word of the day" width="270"> | <img src="screenshots/08-reader-settings.jpg" alt="EPUB reader theme and appearance settings" width="270"> |
+
+Screenshots reflect a development preview, not a public release. The gallery will be updated as MORODIC evolves.
 
 ## Engineering highlights
 
@@ -91,7 +100,7 @@ This simplified overview intentionally omits private configuration, credentials,
 
 - **Public app download:** not available here.
 - **Source code:** private; this repository contains project documentation only.
-- **Screenshots:** pending approved demo captures.
+- **Screenshots:** available above from Android preview builds; visuals and features may change.
 
 See [Project status](docs/STATUS.md) for what is and is not being claimed.
 
